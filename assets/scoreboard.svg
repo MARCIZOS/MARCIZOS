@@ -28,34 +28,34 @@
 
 <rect x="596" y="66" width="560" height="198" rx="12" fill="#0B1119" stroke="#1F2A38" stroke-width="1"/>
 <text x="620" y="100" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7D8DA1" font-weight="700" letter-spacing="1.6" >LANGUAGE MIX</text>
-<text x="620" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >Python</text>
+<text x="620" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >HTML</text>
 <rect x="712" y="126" width="380" height="8" rx="4" fill="#0B1119" stroke="#0B1119" stroke-width="1"/>
 <rect x="712" y="126" width="4" height="8" rx="4" fill="#58A6FF">
-  <animate attributeName="width" values="4;184.3" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  <animate attributeName="width" values="4;158.83999999999997" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
 </rect>
-<text x="1132" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >48.5%</text>
-<text x="620" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >JavaScript</text>
+<text x="1132" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >41.8%</text>
+<text x="620" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >Python</text>
 <rect x="712" y="152" width="380" height="8" rx="4" fill="#0B1119" stroke="#0B1119" stroke-width="1"/>
 <rect x="712" y="152" width="4" height="8" rx="4" fill="#2DD4A0">
-  <animate attributeName="width" values="4;99.18" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  <animate attributeName="width" values="4;115.14" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
 </rect>
-<text x="1132" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >26.1%</text>
-<text x="620" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >TypeScript</text>
+<text x="1132" y="159" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >30.3%</text>
+<text x="620" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >JavaScript</text>
 <rect x="712" y="178" width="380" height="8" rx="4" fill="#0B1119" stroke="#0B1119" stroke-width="1"/>
 <rect x="712" y="178" width="4" height="8" rx="4" fill="#F0A33E">
-  <animate attributeName="width" values="4;44.46" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  <animate attributeName="width" values="4;57.76" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
 </rect>
-<text x="1132" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >11.7%</text>
-<text x="620" y="211" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >CSS</text>
+<text x="1132" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >15.2%</text>
+<text x="620" y="211" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >TypeScript</text>
 <rect x="712" y="204" width="380" height="8" rx="4" fill="#0B1119" stroke="#0B1119" stroke-width="1"/>
 <rect x="712" y="204" width="4" height="8" rx="4" fill="#A371F7">
-  <animate attributeName="width" values="4;35.72" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  <animate attributeName="width" values="4;25.84" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
 </rect>
-<text x="1132" y="211" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >9.4%</text>
-<text x="620" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >HTML</text>
+<text x="1132" y="211" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >6.8%</text>
+<text x="620" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#E6EDF3" font-weight="400" >CSS</text>
 <rect x="712" y="230" width="380" height="8" rx="4" fill="#0B1119" stroke="#0B1119" stroke-width="1"/>
 <rect x="712" y="230" width="4" height="8" rx="4" fill="#F778BA">
-  <animate attributeName="width" values="4;14.44" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  <animate attributeName="width" values="4;20.52" dur="1.1s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
 </rect>
-<text x="1132" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >3.8%</text>
+<text x="1132" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7D8DA1" font-weight="400" text-anchor="end" >5.4%</text>
 </svg>
